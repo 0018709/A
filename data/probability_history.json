@@ -1,969 +1,969 @@
 {
-  "updated_utc": "2026-12-09T20:40:14.939400+00:00",
+  "updated_utc": "2026-12-22T16:39:25.540634+00:00",
   "retention_days": 7,
   "snapshots": [
     {
       "model_version": "expiry-surface-v2",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "time_et": "2026-12-09T15:40:14.939400-05:00",
-      "generated_utc": "2026-12-09T20:40:14.939400+00:00",
-      "spot": 96.76000213623047,
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "time_et": "2026-12-22T11:39:25.540634-05:00",
+      "generated_utc": "2026-12-22T16:39:25.540634+00:00",
+      "spot": 93.54000091552734,
       "expirations": [
-        "2026-12-11",
-        "2026-12-18",
         "2026-12-24",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-08",
+        "2027-01-15"
       ],
       "targets": [
         70.0,
+        75.0,
         80.0,
-        88.0,
+        85.0,
         90.0,
-        97.0,
+        94.0,
         100.0,
         105.0,
         110.0,
-        120.0,
-        130.0
+        120.0
       ],
       "matrix": {
         "70": {
-          "2026-12-11": {
-            "target": 70.0,
-            "source_strike": 70.0,
-            "direction": "down",
-            "close": 0.00141832,
-            "touch": 0.00279644,
-            "raw_close": 0.00141832,
-            "raw_touch": 0.00279644,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 263710.5861231082,
-              "gex": -12441.703702573288,
-              "oi": 2850,
-              "call_volume": 10,
-              "put_volume": 212,
-              "call_oi": 33,
-              "put_oi": 2817
-            }
-          },
-          "2026-12-18": {
-            "target": 70.0,
-            "source_strike": 70.0,
-            "direction": "down",
-            "close": 0.07061053,
-            "touch": 0.13551292,
-            "raw_close": 0.07061053,
-            "raw_touch": 0.13551292,
-            "iv": 1.312503,
-            "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
-            "drivers": {
-              "vex": 4736481.423301292,
-              "gex": -233110.69759992813,
-              "oi": 5520,
-              "call_volume": 1,
-              "put_volume": 171,
-              "call_oi": 538,
-              "put_oi": 4982
-            }
-          },
           "2026-12-24": {
             "target": 70.0,
             "source_strike": 70.0,
             "direction": "down",
-            "close": 0.11839545,
-            "touch": 0.22436841,
-            "raw_close": 0.11839545,
-            "raw_touch": 0.22436841,
-            "iv": 1.227055,
+            "close": 8.37e-06,
+            "touch": 1.663e-05,
+            "raw_close": 8.37e-06,
+            "raw_touch": 1.663e-05,
+            "iv": 0.865236,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 6.2562,
+            "dte": 2.181,
             "drivers": {
-              "vex": 1554929.975442411,
-              "gex": -71463.67520958779,
-              "oi": 1252,
+              "vex": 116380.89485701389,
+              "gex": -5094.125088056609,
+              "oi": 1411,
               "call_volume": 2,
-              "put_volume": 20,
-              "call_oi": 12,
-              "put_oi": 1240
+              "put_volume": 34,
+              "call_oi": 11,
+              "put_oi": 1400
             }
           },
           "2026-12-31": {
             "target": 70.0,
             "source_strike": 70.0,
             "direction": "down",
-            "close": 0.15734105,
-            "touch": 0.29504434,
-            "raw_close": 0.15734105,
-            "raw_touch": 0.29504434,
-            "iv": 1.157299,
+            "close": 0.01671555,
+            "touch": 0.03275212,
+            "raw_close": 0.01671555,
+            "raw_touch": 0.03275212,
+            "iv": 0.836317,
             "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
+            "expected_move": 12.407,
+            "dte": 9.181,
             "drivers": {
-              "vex": 619218.6734960532,
-              "gex": -28695.416306756164,
-              "oi": 489,
-              "call_volume": 4,
-              "put_volume": 9,
-              "call_oi": 6,
-              "put_oi": 483
+              "vex": 712454.4275092835,
+              "gex": -24922.400345493872,
+              "oi": 755,
+              "call_volume": 2,
+              "put_volume": 110,
+              "call_oi": 27,
+              "put_oi": 728
+            }
+          },
+          "2027-01-08": {
+            "target": 70.0,
+            "source_strike": 70.0,
+            "direction": "down",
+            "close": 0.0747286,
+            "touch": 0.14412985,
+            "raw_close": 0.0747286,
+            "raw_touch": 0.14412985,
+            "iv": 0.875321,
+            "iv_quality": "high",
+            "expected_move": 17.7641,
+            "dte": 17.181,
+            "drivers": {
+              "vex": 347873.70936984115,
+              "gex": -13045.710159589033,
+              "oi": 285,
+              "call_volume": 5,
+              "put_volume": 59,
+              "call_oi": 36,
+              "put_oi": 249
+            }
+          },
+          "2027-01-15": {
+            "target": 70.0,
+            "source_strike": 70.0,
+            "direction": "down",
+            "close": 0.12626928,
+            "touch": 0.24048892,
+            "raw_close": 0.12626928,
+            "raw_touch": 0.24048892,
+            "iv": 0.901856,
+            "iv_quality": "high",
+            "expected_move": 21.7133,
+            "dte": 24.181,
+            "drivers": {
+              "vex": 10752482.819822313,
+              "gex": -406636.63391731755,
+              "oi": 7871,
+              "call_volume": 1,
+              "put_volume": 184,
+              "call_oi": 799,
+              "put_oi": 7072
+            }
+          }
+        },
+        "75": {
+          "2026-12-24": {
+            "target": 75.0,
+            "source_strike": 75.0,
+            "direction": "down",
+            "close": 0.00053213,
+            "touch": 0.00105596,
+            "raw_close": 0.00053213,
+            "raw_touch": 0.00105596,
+            "iv": 0.865236,
+            "iv_quality": "high",
+            "expected_move": 6.2562,
+            "dte": 2.181,
+            "drivers": {
+              "vex": 104390.99568854852,
+              "gex": -5116.399710861881,
+              "oi": 483,
+              "call_volume": 5,
+              "put_volume": 4,
+              "call_oi": 51,
+              "put_oi": 432
+            }
+          },
+          "2026-12-31": {
+            "target": 75.0,
+            "source_strike": 75.0,
+            "direction": "down",
+            "close": 0.05405915,
+            "touch": 0.10554574,
+            "raw_close": 0.05405915,
+            "raw_touch": 0.10554574,
+            "iv": 0.836317,
+            "iv_quality": "high",
+            "expected_move": 12.407,
+            "dte": 9.181,
+            "drivers": {
+              "vex": 2081895.0179723792,
+              "gex": -90439.95755243288,
+              "oi": 1290,
+              "call_volume": 1,
+              "put_volume": 82,
+              "call_oi": 14,
+              "put_oi": 1276
+            }
+          },
+          "2027-01-08": {
+            "target": 75.0,
+            "source_strike": 75.0,
+            "direction": "down",
+            "close": 0.14048199,
+            "touch": 0.26963707,
+            "raw_close": 0.14048199,
+            "raw_touch": 0.26963707,
+            "iv": 0.875321,
+            "iv_quality": "high",
+            "expected_move": 17.7641,
+            "dte": 17.181,
+            "drivers": {
+              "vex": 1060468.3033439992,
+              "gex": -49426.02515117399,
+              "oi": 581,
+              "call_volume": 2,
+              "put_volume": 61,
+              "call_oi": 15,
+              "put_oi": 566
+            }
+          },
+          "2027-01-15": {
+            "target": 75.0,
+            "source_strike": 75.0,
+            "direction": "down",
+            "close": 0.19850141,
+            "touch": 0.37597057,
+            "raw_close": 0.19850141,
+            "raw_touch": 0.37597057,
+            "iv": 0.901856,
+            "iv_quality": "high",
+            "expected_move": 21.7133,
+            "dte": 24.181,
+            "drivers": {
+              "vex": 21460698.313941523,
+              "gex": -1072082.1306857208,
+              "oi": 17966,
+              "call_volume": 1,
+              "put_volume": 444,
+              "call_oi": 2958,
+              "put_oi": 15008
             }
           }
         },
         "80": {
-          "2026-12-11": {
-            "target": 80.0,
-            "source_strike": 80.0,
-            "direction": "down",
-            "close": 0.04158383,
-            "touch": 0.08149982,
-            "raw_close": 0.04158383,
-            "raw_touch": 0.08149982,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 1351545.6806470107,
-              "gex": -119274.73030435121,
-              "oi": 2090,
-              "call_volume": 33,
-              "put_volume": 2446,
-              "call_oi": 353,
-              "put_oi": 1737
-            }
-          },
-          "2026-12-18": {
-            "target": 80.0,
-            "source_strike": 80.0,
-            "direction": "down",
-            "close": 0.20501182,
-            "touch": 0.38932359,
-            "raw_close": 0.20501182,
-            "raw_touch": 0.38932359,
-            "iv": 1.312503,
-            "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
-            "drivers": {
-              "vex": 10051860.484921489,
-              "gex": -844114.875405928,
-              "oi": 9731,
-              "call_volume": 48,
-              "put_volume": 689,
-              "call_oi": 980,
-              "put_oi": 8751
-            }
-          },
           "2026-12-24": {
             "target": 80.0,
             "source_strike": 80.0,
             "direction": "down",
-            "close": 0.25898372,
-            "touch": 0.4851073,
-            "raw_close": 0.25898372,
-            "raw_touch": 0.4851073,
-            "iv": 1.227055,
+            "close": 0.01049935,
+            "touch": 0.02078898,
+            "raw_close": 0.01049935,
+            "raw_touch": 0.02078898,
+            "iv": 0.865236,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 6.2562,
+            "dte": 2.181,
             "drivers": {
-              "vex": 576456.271139092,
-              "gex": -45912.99528101076,
-              "oi": 528,
-              "call_volume": 15,
-              "put_volume": 10,
-              "call_oi": 40,
-              "put_oi": 488
+              "vex": 843977.5221869686,
+              "gex": -54273.03846994302,
+              "oi": 1052,
+              "call_volume": 3,
+              "put_volume": 212,
+              "call_oi": 69,
+              "put_oi": 983
             }
           },
           "2026-12-31": {
             "target": 80.0,
             "source_strike": 80.0,
             "direction": "down",
-            "close": 0.29611077,
-            "touch": 0.54846644,
-            "raw_close": 0.29611077,
-            "raw_touch": 0.54846644,
-            "iv": 1.157299,
+            "close": 0.13132865,
+            "touch": 0.25529151,
+            "raw_close": 0.13132865,
+            "raw_touch": 0.25529151,
+            "iv": 0.836317,
             "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
+            "expected_move": 12.407,
+            "dte": 9.181,
             "drivers": {
-              "vex": 158942.86468032683,
-              "gex": -12217.979719878662,
-              "oi": 536,
-              "call_volume": 6,
-              "put_volume": 72,
-              "call_oi": 205,
-              "put_oi": 331
+              "vex": 10618259.284383286,
+              "gex": -645567.382361996,
+              "oi": 5523,
+              "call_volume": 7,
+              "put_volume": 1942,
+              "call_oi": 305,
+              "put_oi": 5218
+            }
+          },
+          "2027-01-08": {
+            "target": 80.0,
+            "source_strike": 80.0,
+            "direction": "down",
+            "close": 0.23016104,
+            "touch": 0.43932801,
+            "raw_close": 0.23016104,
+            "raw_touch": 0.43932801,
+            "iv": 0.875321,
+            "iv_quality": "high",
+            "expected_move": 17.7641,
+            "dte": 17.181,
+            "drivers": {
+              "vex": 570066.0037058471,
+              "gex": -37628.057109973044,
+              "oi": 385,
+              "call_volume": 1,
+              "put_volume": 135,
+              "call_oi": 43,
+              "put_oi": 342
+            }
+          },
+          "2027-01-15": {
+            "target": 80.0,
+            "source_strike": 80.0,
+            "direction": "down",
+            "close": 0.28469286,
+            "touch": 0.53594099,
+            "raw_close": 0.28469286,
+            "raw_touch": 0.53594099,
+            "iv": 0.901856,
+            "iv_quality": "high",
+            "expected_move": 21.7133,
+            "dte": 24.181,
+            "drivers": {
+              "vex": 8593928.69721668,
+              "gex": -640910.4130919375,
+              "oi": 18067,
+              "call_volume": 42,
+              "put_volume": 189,
+              "call_oi": 6190,
+              "put_oi": 11877
             }
           }
         },
-        "88": {
-          "2026-12-11": {
-            "target": 88.0,
-            "source_strike": 88.0,
-            "direction": "down",
-            "close": 0.20080834,
-            "touch": 0.39065289,
-            "raw_close": 0.20080834,
-            "raw_touch": 0.39065289,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 248164.01903227463,
-              "gex": -41811.82870734518,
-              "oi": 252,
-              "call_volume": 14,
-              "put_volume": 203,
-              "call_oi": 35,
-              "put_oi": 217
-            }
-          },
-          "2026-12-18": {
-            "target": 88.0,
-            "source_strike": 88.0,
-            "direction": "down",
-            "close": 0.35876763,
-            "touch": 0.67434495,
-            "raw_close": 0.35876763,
-            "raw_touch": 0.67434495,
-            "iv": 1.312503,
-            "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
-            "drivers": {
-              "vex": 4575411.348906371,
-              "gex": -821774.6400397208,
-              "oi": 5456,
-              "call_volume": 4,
-              "put_volume": 173,
-              "call_oi": 121,
-              "put_oi": 5335
-            }
-          },
+        "85": {
           "2026-12-24": {
-            "target": 88.0,
-            "source_strike": 88.0,
+            "target": 85.0,
+            "source_strike": 85.0,
             "direction": "down",
-            "close": 0.3960825,
-            "touch": 0.73395817,
-            "raw_close": 0.3960825,
-            "raw_touch": 0.73395817,
-            "iv": 1.227055,
+            "close": 0.08052174,
+            "touch": 0.15891185,
+            "raw_close": 0.08052174,
+            "raw_touch": 0.15891185,
+            "iv": 0.865236,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 6.2562,
+            "dte": 2.181,
             "drivers": {
-              "vex": 0.0,
-              "gex": 0.0,
-              "oi": 20,
-              "call_volume": 0,
-              "put_volume": 0,
-              "call_oi": 5,
-              "put_oi": 15
+              "vex": 3328815.1891678134,
+              "gex": -320007.08821375115,
+              "oi": 2156,
+              "call_volume": 4,
+              "put_volume": 432,
+              "call_oi": 268,
+              "put_oi": 1888
             }
           },
           "2026-12-31": {
-            "target": 88.0,
-            "source_strike": 88.0,
+            "target": 85.0,
+            "source_strike": 85.0,
             "direction": "down",
-            "close": 0.42063345,
-            "touch": 0.77057264,
-            "raw_close": 0.42063345,
-            "raw_touch": 0.77057264,
-            "iv": 1.157299,
+            "close": 0.25364462,
+            "touch": 0.49043275,
+            "raw_close": 0.25364462,
+            "raw_touch": 0.49043275,
+            "iv": 0.836317,
             "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
+            "expected_move": 12.407,
+            "dte": 9.181,
             "drivers": {
-              "vex": 0.0,
-              "gex": 0.0,
-              "oi": 0,
-              "call_volume": 0,
-              "put_volume": 0,
-              "call_oi": 0,
-              "put_oi": 0
+              "vex": 1786965.5665397982,
+              "gex": -180609.81715254427,
+              "oi": 1188,
+              "call_volume": 7,
+              "put_volume": 282,
+              "call_oi": 143,
+              "put_oi": 1045
+            }
+          },
+          "2027-01-08": {
+            "target": 85.0,
+            "source_strike": 85.0,
+            "direction": "down",
+            "close": 0.33757657,
+            "touch": 0.64032826,
+            "raw_close": 0.33757657,
+            "raw_touch": 0.64032826,
+            "iv": 0.875321,
+            "iv_quality": "high",
+            "expected_move": 17.7641,
+            "dte": 17.181,
+            "drivers": {
+              "vex": 455152.7361276309,
+              "gex": -53197.14852407755,
+              "oi": 528,
+              "call_volume": 29,
+              "put_volume": 180,
+              "call_oi": 96,
+              "put_oi": 432
+            }
+          },
+          "2027-01-15": {
+            "target": 85.0,
+            "source_strike": 85.0,
+            "direction": "down",
+            "close": 0.37912198,
+            "touch": 0.70894755,
+            "raw_close": 0.37912198,
+            "raw_touch": 0.70894755,
+            "iv": 0.901856,
+            "iv_quality": "high",
+            "expected_move": 21.7133,
+            "dte": 24.181,
+            "drivers": {
+              "vex": 7295069.698590254,
+              "gex": -964228.589132217,
+              "oi": 8439,
+              "call_volume": 99,
+              "put_volume": 975,
+              "call_oi": 674,
+              "put_oi": 7765
             }
           }
         },
         "90": {
-          "2026-12-11": {
-            "target": 90.0,
-            "source_strike": 90.0,
-            "direction": "down",
-            "close": 0.26500924,
-            "touch": 0.51432714,
-            "raw_close": 0.26500924,
-            "raw_touch": 0.51432714,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 977797.558853981,
-              "gex": -257335.36276926857,
-              "oi": 1771,
-              "call_volume": 94,
-              "put_volume": 1253,
-              "call_oi": 386,
-              "put_oi": 1385
-            }
-          },
-          "2026-12-18": {
-            "target": 90.0,
-            "source_strike": 90.0,
-            "direction": "down",
-            "close": 0.40021195,
-            "touch": 0.75010451,
-            "raw_close": 0.40021195,
-            "raw_touch": 0.75010451,
-            "iv": 1.312503,
-            "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
-            "drivers": {
-              "vex": 2121740.801187434,
-              "gex": -579174.4060930973,
-              "oi": 6811,
-              "call_volume": 65,
-              "put_volume": 880,
-              "call_oi": 1619,
-              "put_oi": 5192
-            }
-          },
           "2026-12-24": {
             "target": 90.0,
             "source_strike": 90.0,
             "direction": "down",
-            "close": 0.43124773,
-            "touch": 0.79680471,
-            "raw_close": 0.43124773,
-            "raw_touch": 0.79680471,
-            "iv": 1.227055,
+            "close": 0.29220348,
+            "touch": 0.573767,
+            "raw_close": 0.29220348,
+            "raw_touch": 0.573767,
+            "iv": 0.865236,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 6.2562,
+            "dte": 2.181,
             "drivers": {
-              "vex": 43576.22747614511,
-              "gex": -14715.562969627055,
-              "oi": 564,
-              "call_volume": 19,
-              "put_volume": 37,
-              "call_oi": 227,
-              "put_oi": 337
+              "vex": -99589.08025654266,
+              "gex": -97985.40881126001,
+              "oi": 2985,
+              "call_volume": 105,
+              "put_volume": 1250,
+              "call_oi": 1324,
+              "put_oi": 1661
             }
           },
           "2026-12-31": {
             "target": 90.0,
             "source_strike": 90.0,
             "direction": "down",
-            "close": 0.45176509,
-            "touch": 0.82519317,
-            "raw_close": 0.45176509,
-            "raw_touch": 0.82519317,
-            "iv": 1.157299,
+            "close": 0.40821877,
+            "touch": 0.7841676,
+            "raw_close": 0.40821877,
+            "raw_touch": 0.7841676,
+            "iv": 0.836317,
             "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
+            "expected_move": 12.407,
+            "dte": 9.181,
             "drivers": {
-              "vex": 50594.92575567574,
-              "gex": -22841.638147751448,
-              "oi": 702,
-              "call_volume": 20,
-              "put_volume": 36,
-              "call_oi": 253,
-              "put_oi": 449
+              "vex": 201694.68606050784,
+              "gex": -65300.35655997266,
+              "oi": 1051,
+              "call_volume": 124,
+              "put_volume": 197,
+              "call_oi": 390,
+              "put_oi": 661
+            }
+          },
+          "2027-01-08": {
+            "target": 90.0,
+            "source_strike": 90.0,
+            "direction": "down",
+            "close": 0.45299114,
+            "touch": 0.85318379,
+            "raw_close": 0.45299114,
+            "raw_touch": 0.85318379,
+            "iv": 0.875321,
+            "iv_quality": "high",
+            "expected_move": 17.7641,
+            "dte": 17.181,
+            "drivers": {
+              "vex": 418373.3620486162,
+              "gex": -174162.83453901453,
+              "oi": 1287,
+              "call_volume": 15,
+              "put_volume": 294,
+              "call_oi": 168,
+              "put_oi": 1119
+            }
+          },
+          "2027-01-15": {
+            "target": 90.0,
+            "source_strike": 90.0,
+            "direction": "down",
+            "close": 0.47546017,
+            "touch": 0.88263442,
+            "raw_close": 0.47546017,
+            "raw_touch": 0.88263442,
+            "iv": 0.901856,
+            "iv_quality": "high",
+            "expected_move": 21.7133,
+            "dte": 24.181,
+            "drivers": {
+              "vex": -395610.2871500434,
+              "gex": 204843.01156364038,
+              "oi": 7528,
+              "call_volume": 48,
+              "put_volume": 191,
+              "call_oi": 4399,
+              "put_oi": 3129
             }
           }
         },
-        "97": {
-          "2026-12-11": {
-            "target": 97.0,
-            "source_strike": 97.0,
-            "direction": "up",
-            "close": 0.47031535,
-            "touch": 0.98027314,
-            "raw_close": 0.47031535,
-            "raw_touch": 0.98027314,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 466.1739769718697,
-              "gex": 5863.756850864651,
-              "oi": 699,
-              "call_volume": 3556,
-              "put_volume": 701,
-              "call_oi": 341,
-              "put_oi": 358
-            }
-          },
-          "2026-12-18": {
-            "target": 97.0,
-            "source_strike": 97.0,
-            "direction": "up",
-            "close": 0.45606618,
-            "touch": 0.98920244,
-            "raw_close": 0.45606618,
-            "raw_touch": 0.98920244,
-            "iv": 1.312503,
-            "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
-            "drivers": {
-              "vex": 15344.606851969118,
-              "gex": 5976.122188454974,
-              "oi": 1112,
-              "call_volume": 622,
-              "put_volume": 90,
-              "call_oi": 581,
-              "put_oi": 531
-            }
-          },
+        "94": {
           "2026-12-24": {
-            "target": 97.0,
-            "source_strike": 97.0,
+            "target": 94.0,
+            "source_strike": 94.0,
             "direction": "up",
-            "close": 0.44916361,
-            "touch": 0.99084059,
-            "raw_close": 0.44916361,
-            "raw_touch": 0.99084059,
-            "iv": 1.227055,
+            "close": 0.45889631,
+            "touch": 0.93944589,
+            "raw_close": 0.45889631,
+            "raw_touch": 0.93944589,
+            "iv": 0.865236,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 6.2562,
+            "dte": 2.181,
             "drivers": {
-              "vex": 0.0,
-              "gex": 0.0,
-              "oi": 5,
-              "call_volume": 0,
-              "put_volume": 0,
-              "call_oi": 3,
-              "put_oi": 2
+              "vex": -209383.700350464,
+              "gex": -264893.0923566206,
+              "oi": 635,
+              "call_volume": 390,
+              "put_volume": 727,
+              "call_oi": 75,
+              "put_oi": 560
             }
           },
           "2026-12-31": {
-            "target": 97.0,
-            "source_strike": 97.0,
+            "target": 94.0,
+            "source_strike": 94.0,
             "direction": "up",
-            "close": 0.44340765,
-            "touch": 0.99182844,
-            "raw_close": 0.44340765,
-            "raw_touch": 0.99182844,
-            "iv": 1.157299,
+            "close": 0.46187207,
+            "touch": 0.96834263,
+            "raw_close": 0.46187207,
+            "raw_touch": 0.96834263,
+            "iv": 0.836317,
             "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
+            "expected_move": 12.407,
+            "dte": 9.181,
+            "drivers": {
+              "vex": -9628.879433028378,
+              "gex": -5921.976892283768,
+              "oi": 165,
+              "call_volume": 198,
+              "put_volume": 58,
+              "call_oi": 70,
+              "put_oi": 95
+            }
+          },
+          "2027-01-08": {
+            "target": 94.0,
+            "source_strike": 94.0,
+            "direction": "up",
+            "close": 0.45585919,
+            "touch": 0.97717075,
+            "raw_close": 0.45585919,
+            "raw_touch": 0.97717075,
+            "iv": 0.875321,
+            "iv_quality": "high",
+            "expected_move": 17.7641,
+            "dte": 17.181,
             "drivers": {
               "vex": 0.0,
               "gex": 0.0,
-              "oi": 0,
+              "oi": 7,
               "call_volume": 0,
               "put_volume": 0,
               "call_oi": 0,
-              "put_oi": 0
+              "put_oi": 7
+            }
+          },
+          "2027-01-15": {
+            "target": 94.0,
+            "source_strike": 94.0,
+            "direction": "up",
+            "close": 0.44995251,
+            "touch": 0.98087788,
+            "raw_close": 0.44995251,
+            "raw_touch": 0.98087788,
+            "iv": 0.901856,
+            "iv_quality": "high",
+            "expected_move": 21.7133,
+            "dte": 24.181,
+            "drivers": {
+              "vex": 0.0,
+              "gex": 0.0,
+              "oi": 38,
+              "call_volume": 0,
+              "put_volume": 0,
+              "call_oi": 22,
+              "put_oi": 16
             }
           }
         },
         "100": {
-          "2026-12-11": {
-            "target": 100.0,
-            "source_strike": 100.0,
-            "direction": "up",
-            "close": 0.35937271,
-            "touch": 0.74529917,
-            "raw_close": 0.35937271,
-            "raw_touch": 0.74529917,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 976938.0117873412,
-              "gex": 307829.9065358661,
-              "oi": 4280,
-              "call_volume": 3090,
-              "put_volume": 284,
-              "call_oi": 2476,
-              "put_oi": 1804
-            }
-          },
-          "2026-12-18": {
-            "target": 100.0,
-            "source_strike": 100.0,
-            "direction": "up",
-            "close": 0.39819333,
-            "touch": 0.85903081,
-            "raw_close": 0.39819333,
-            "raw_touch": 0.85903081,
-            "iv": 1.312503,
-            "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
-            "drivers": {
-              "vex": 1231778.8774214513,
-              "gex": 302355.352360195,
-              "oi": 9262,
-              "call_volume": 2361,
-              "put_volume": 261,
-              "call_oi": 5421,
-              "put_oi": 3841
-            }
-          },
           "2026-12-24": {
             "target": 100.0,
             "source_strike": 100.0,
             "direction": "up",
-            "close": 0.40122875,
-            "touch": 0.88025887,
-            "raw_close": 0.40122875,
-            "raw_touch": 0.88025887,
-            "iv": 1.227055,
+            "close": 0.15189188,
+            "touch": 0.30862697,
+            "raw_close": 0.15189188,
+            "raw_touch": 0.30862697,
+            "iv": 0.865236,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 6.2562,
+            "dte": 2.181,
             "drivers": {
-              "vex": -142627.3735707662,
-              "gex": -28027.064245963433,
-              "oi": 784,
-              "call_volume": 128,
-              "put_volume": 18,
-              "call_oi": 313,
-              "put_oi": 471
+              "vex": -10077643.71149179,
+              "gex": -1619092.462182482,
+              "oi": 9916,
+              "call_volume": 2795,
+              "put_volume": 2237,
+              "call_oi": 2608,
+              "put_oi": 7308
             }
           },
           "2026-12-31": {
             "target": 100.0,
             "source_strike": 100.0,
             "direction": "up",
-            "close": 0.40148508,
-            "touch": 0.8930961,
-            "raw_close": 0.40148508,
-            "raw_touch": 0.8930961,
-            "iv": 1.157299,
+            "close": 0.28698425,
+            "touch": 0.59638398,
+            "raw_close": 0.28698425,
+            "raw_touch": 0.59638398,
+            "iv": 0.836317,
             "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
+            "expected_move": 12.407,
+            "dte": 9.181,
             "drivers": {
-              "vex": 23629.70089842286,
-              "gex": 3952.1979218521374,
-              "oi": 688,
-              "call_volume": 201,
-              "put_volume": 41,
-              "call_oi": 356,
-              "put_oi": 332
+              "vex": 9700615.086787391,
+              "gex": 1050848.7419033023,
+              "oi": 4845,
+              "call_volume": 1051,
+              "put_volume": 107,
+              "call_oi": 4402,
+              "put_oi": 443
+            }
+          },
+          "2027-01-08": {
+            "target": 100.0,
+            "source_strike": 100.0,
+            "direction": "up",
+            "close": 0.33116883,
+            "touch": 0.70312922,
+            "raw_close": 0.33116883,
+            "raw_touch": 0.70312922,
+            "iv": 0.875321,
+            "iv_quality": "high",
+            "expected_move": 17.7641,
+            "dte": 17.181,
+            "drivers": {
+              "vex": 372038.2161226337,
+              "gex": 37845.5176547121,
+              "oi": 609,
+              "call_volume": 47,
+              "put_volume": 22,
+              "call_oi": 398,
+              "put_oi": 211
+            }
+          },
+          "2027-01-15": {
+            "target": 100.0,
+            "source_strike": 100.0,
+            "direction": "up",
+            "close": 0.34740407,
+            "touch": 0.74981214,
+            "raw_close": 0.34740407,
+            "raw_touch": 0.74981214,
+            "iv": 0.901856,
+            "iv_quality": "high",
+            "expected_move": 21.7133,
+            "dte": 24.181,
+            "drivers": {
+              "vex": 925623.9929186422,
+              "gex": 85482.62972330838,
+              "oi": 19299,
+              "call_volume": 246,
+              "put_volume": 47,
+              "call_oi": 9875,
+              "put_oi": 9424
             }
           }
         },
         "105": {
-          "2026-12-11": {
-            "target": 105.0,
-            "source_strike": 105.0,
-            "direction": "up",
-            "close": 0.20676138,
-            "touch": 0.42607481,
-            "raw_close": 0.20676138,
-            "raw_touch": 0.42607481,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 2785407.987191203,
-              "gex": 411975.79798781493,
-              "oi": 2725,
-              "call_volume": 4102,
-              "put_volume": 39,
-              "call_oi": 2061,
-              "put_oi": 664
-            }
-          },
-          "2026-12-18": {
-            "target": 105.0,
-            "source_strike": 105.0,
-            "direction": "up",
-            "close": 0.31044899,
-            "touch": 0.66463243,
-            "raw_close": 0.31044899,
-            "raw_touch": 0.66463243,
-            "iv": 1.312503,
-            "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
-            "drivers": {
-              "vex": 1856066.2197524016,
-              "gex": 230871.5704384903,
-              "oi": 4569,
-              "call_volume": 339,
-              "put_volume": 26,
-              "call_oi": 2896,
-              "put_oi": 1673
-            }
-          },
           "2026-12-24": {
             "target": 105.0,
             "source_strike": 105.0,
             "direction": "up",
-            "close": 0.3277193,
-            "touch": 0.71330421,
-            "raw_close": 0.3277193,
-            "raw_touch": 0.71330421,
-            "iv": 1.227055,
+            "close": 0.03938687,
+            "touch": 0.07974221,
+            "raw_close": 0.03938687,
+            "raw_touch": 0.07974221,
+            "iv": 0.865236,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 6.2562,
+            "dte": 2.181,
             "drivers": {
-              "vex": 61728.114452359965,
-              "gex": 6976.506694392214,
-              "oi": 662,
-              "call_volume": 135,
-              "put_volume": 43,
-              "call_oi": 355,
-              "put_oi": 307
+              "vex": 3200691.619943367,
+              "gex": 204266.91507584698,
+              "oi": 2879,
+              "call_volume": 1191,
+              "put_volume": 72,
+              "call_oi": 2383,
+              "put_oi": 496
             }
           },
           "2026-12-31": {
             "target": 105.0,
             "source_strike": 105.0,
             "direction": "up",
-            "close": 0.33681478,
-            "touch": 0.7431868,
-            "raw_close": 0.33681478,
-            "raw_touch": 0.7431868,
-            "iv": 1.157299,
+            "close": 0.17616979,
+            "touch": 0.36413734,
+            "raw_close": 0.17616979,
+            "raw_touch": 0.36413734,
+            "iv": 0.836317,
             "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
+            "expected_move": 12.407,
+            "dte": 9.181,
             "drivers": {
-              "vex": 299328.02398474375,
-              "gex": 28493.172693437948,
-              "oi": 627,
-              "call_volume": 62,
-              "put_volume": 12,
-              "call_oi": 415,
-              "put_oi": 212
+              "vex": 6741657.896293464,
+              "gex": 435436.63895787287,
+              "oi": 2700,
+              "call_volume": 297,
+              "put_volume": 3,
+              "call_oi": 2400,
+              "put_oi": 300
+            }
+          },
+          "2027-01-08": {
+            "target": 105.0,
+            "source_strike": 105.0,
+            "direction": "up",
+            "close": 0.24396598,
+            "touch": 0.51474315,
+            "raw_close": 0.24396598,
+            "raw_touch": 0.51474315,
+            "iv": 0.875321,
+            "iv_quality": "high",
+            "expected_move": 17.7641,
+            "dte": 17.181,
+            "drivers": {
+              "vex": 4585853.013034729,
+              "gex": 301026.0498828963,
+              "oi": 1980,
+              "call_volume": 163,
+              "put_volume": 1,
+              "call_oi": 1850,
+              "put_oi": 130
+            }
+          },
+          "2027-01-15": {
+            "target": 105.0,
+            "source_strike": 105.0,
+            "direction": "up",
+            "close": 0.27341241,
+            "touch": 0.58614173,
+            "raw_close": 0.27341241,
+            "raw_touch": 0.58614173,
+            "iv": 0.901856,
+            "iv_quality": "high",
+            "expected_move": 21.7133,
+            "dte": 24.181,
+            "drivers": {
+              "vex": 3061594.3689155467,
+              "gex": 193444.27572987112,
+              "oi": 6626,
+              "call_volume": 753,
+              "put_volume": 14,
+              "call_oi": 3941,
+              "put_oi": 2685
             }
           }
         },
         "110": {
-          "2026-12-11": {
-            "target": 110.0,
-            "source_strike": 110.0,
-            "direction": "up",
-            "close": 0.10492214,
-            "touch": 0.21521529,
-            "raw_close": 0.10492214,
-            "raw_touch": 0.21521529,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 3578401.479186133,
-              "gex": 333020.52862463414,
-              "oi": 3877,
-              "call_volume": 3037,
-              "put_volume": 40,
-              "call_oi": 2900,
-              "put_oi": 977
-            }
-          },
-          "2026-12-18": {
-            "target": 110.0,
-            "source_strike": 110.0,
-            "direction": "up",
-            "close": 0.2357245,
-            "touch": 0.50148546,
-            "raw_close": 0.2357245,
-            "raw_touch": 0.50148546,
-            "iv": 1.312503,
-            "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
-            "drivers": {
-              "vex": 2487410.2439126084,
-              "gex": 179694.56583654217,
-              "oi": 7050,
-              "call_volume": 1274,
-              "put_volume": 172,
-              "call_oi": 3974,
-              "put_oi": 3076
-            }
-          },
           "2026-12-24": {
             "target": 110.0,
             "source_strike": 110.0,
             "direction": "up",
-            "close": 0.26331806,
-            "touch": 0.56930712,
-            "raw_close": 0.26331806,
-            "raw_touch": 0.56930712,
-            "iv": 1.227055,
+            "close": 0.00707572,
+            "touch": 0.01429217,
+            "raw_close": 0.00707572,
+            "raw_touch": 0.01429217,
+            "iv": 0.865236,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 6.2562,
+            "dte": 2.181,
             "drivers": {
-              "vex": 989490.9203403979,
-              "gex": 75083.21887720001,
-              "oi": 889,
-              "call_volume": 388,
-              "put_volume": 3,
-              "call_oi": 697,
-              "put_oi": 192
+              "vex": 3519473.275702932,
+              "gex": 175812.5741124663,
+              "oi": 6271,
+              "call_volume": 3587,
+              "put_volume": 37,
+              "call_oi": 5975,
+              "put_oi": 296
             }
           },
           "2026-12-31": {
             "target": 110.0,
             "source_strike": 110.0,
             "direction": "up",
-            "close": 0.27932385,
-            "touch": 0.61206893,
-            "raw_close": 0.27932385,
-            "raw_touch": 0.61206893,
-            "iv": 1.157299,
+            "close": 0.10013376,
+            "touch": 0.20612205,
+            "raw_close": 0.10013376,
+            "raw_touch": 0.20612205,
+            "iv": 0.836317,
             "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
+            "expected_move": 12.407,
+            "dte": 9.181,
             "drivers": {
-              "vex": 1990772.787895126,
-              "gex": 134645.13746541197,
-              "oi": 1414,
-              "call_volume": 146,
-              "put_volume": 77,
-              "call_oi": 1203,
-              "put_oi": 211
+              "vex": 5966976.070877593,
+              "gex": 279546.9491648782,
+              "oi": 2607,
+              "call_volume": 261,
+              "put_volume": 23,
+              "call_oi": 2289,
+              "put_oi": 318
+            }
+          },
+          "2027-01-08": {
+            "target": 110.0,
+            "source_strike": 110.0,
+            "direction": "up",
+            "close": 0.1739779,
+            "touch": 0.36520281,
+            "raw_close": 0.1739779,
+            "raw_touch": 0.36520281,
+            "iv": 0.875321,
+            "iv_quality": "high",
+            "expected_move": 17.7641,
+            "dte": 17.181,
+            "drivers": {
+              "vex": 2879938.4415616565,
+              "gex": 139534.22175482538,
+              "oi": 1057,
+              "call_volume": 161,
+              "put_volume": 4,
+              "call_oi": 996,
+              "put_oi": 61
+            }
+          },
+          "2027-01-15": {
+            "target": 110.0,
+            "source_strike": 110.0,
+            "direction": "up",
+            "close": 0.21100716,
+            "touch": 0.44980599,
+            "raw_close": 0.21100716,
+            "raw_touch": 0.44980599,
+            "iv": 0.901856,
+            "iv_quality": "high",
+            "expected_move": 21.7133,
+            "dte": 24.181,
+            "drivers": {
+              "vex": 4283837.099371349,
+              "gex": 198885.66033396253,
+              "oi": 9164,
+              "call_volume": 340,
+              "put_volume": 9,
+              "call_oi": 5287,
+              "put_oi": 3877
             }
           }
         },
         "120": {
-          "2026-12-11": {
-            "target": 120.0,
-            "source_strike": 120.0,
-            "direction": "up",
-            "close": 0.01922515,
-            "touch": 0.03919559,
-            "raw_close": 0.01922515,
-            "raw_touch": 0.03919559,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 2686597.5725881075,
-              "gex": 162609.19806268456,
-              "oi": 4315,
-              "call_volume": 2155,
-              "put_volume": 23,
-              "call_oi": 4127,
-              "put_oi": 188
-            }
-          },
-          "2026-12-18": {
-            "target": 120.0,
-            "source_strike": 120.0,
-            "direction": "up",
-            "close": 0.1267301,
-            "touch": 0.26701711,
-            "raw_close": 0.1267301,
-            "raw_touch": 0.26701711,
-            "iv": 1.312503,
-            "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
-            "drivers": {
-              "vex": 5924244.648557182,
-              "gex": 307367.3236978765,
-              "oi": 7136,
-              "call_volume": 955,
-              "put_volume": 49,
-              "call_oi": 4852,
-              "put_oi": 2284
-            }
-          },
           "2026-12-24": {
             "target": 120.0,
             "source_strike": 120.0,
             "direction": "up",
-            "close": 0.16285688,
-            "touch": 0.34839852,
-            "raw_close": 0.16285688,
-            "raw_touch": 0.34839852,
-            "iv": 1.227055,
+            "close": 8.689e-05,
+            "touch": 0.00017504,
+            "raw_close": 8.689e-05,
+            "raw_touch": 0.00017504,
+            "iv": 0.865236,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 6.2562,
+            "dte": 2.181,
             "drivers": {
-              "vex": 1736835.0812443057,
-              "gex": 82670.7819067714,
-              "oi": 1058,
-              "call_volume": 617,
-              "put_volume": 3,
-              "call_oi": 872,
-              "put_oi": 186
+              "vex": 238035.25915758463,
+              "gex": 6783.708434254415,
+              "oi": 2578,
+              "call_volume": 109,
+              "put_volume": 1,
+              "call_oi": 2432,
+              "put_oi": 146
             }
           },
           "2026-12-31": {
             "target": 120.0,
             "source_strike": 120.0,
             "direction": "up",
-            "close": 0.18646499,
-            "touch": 0.40404571,
-            "raw_close": 0.18646499,
-            "raw_touch": 0.40404571,
-            "iv": 1.157299,
+            "close": 0.02638516,
+            "touch": 0.05399954,
+            "raw_close": 0.02638516,
+            "raw_touch": 0.05399954,
+            "iv": 0.836317,
             "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
+            "expected_move": 12.407,
+            "dte": 9.181,
             "drivers": {
-              "vex": 2734704.5060526533,
-              "gex": 120954.23355694328,
-              "oi": 1367,
-              "call_volume": 388,
-              "put_volume": 2,
-              "call_oi": 1208,
-              "put_oi": 159
-            }
-          }
-        },
-        "130": {
-          "2026-12-11": {
-            "target": 130.0,
-            "source_strike": 130.0,
-            "direction": "up",
-            "close": 0.00239599,
-            "touch": 0.00486685,
-            "raw_close": 0.00239599,
-            "raw_touch": 0.00486685,
-            "iv": 1.43555,
-            "iv_quality": "high",
-            "expected_move": 10.3173,
-            "dte": 2.014,
-            "drivers": {
-              "vex": 273174.94483411877,
-              "gex": 5649.723067656607,
-              "oi": 3983,
-              "call_volume": 267,
-              "put_volume": 9,
-              "call_oi": 3471,
-              "put_oi": 512
+              "vex": 3574779.7080711345,
+              "gex": 116869.3000388658,
+              "oi": 2434,
+              "call_volume": 198,
+              "put_volume": 1,
+              "call_oi": 2245,
+              "put_oi": 189
             }
           },
-          "2026-12-18": {
-            "target": 130.0,
-            "source_strike": 130.0,
+          "2027-01-08": {
+            "target": 120.0,
+            "source_strike": 120.0,
             "direction": "up",
-            "close": 0.06300091,
-            "touch": 0.1318214,
-            "raw_close": 0.06300091,
-            "raw_touch": 0.1318214,
-            "iv": 1.312503,
+            "close": 0.0812464,
+            "touch": 0.16923147,
+            "raw_close": 0.0812464,
+            "raw_touch": 0.16923147,
+            "iv": 0.875321,
             "iv_quality": "high",
-            "expected_move": 19.9573,
-            "dte": 9.014,
+            "expected_move": 17.7641,
+            "dte": 17.181,
             "drivers": {
-              "vex": 4176878.648274264,
-              "gex": 151610.66733485993,
-              "oi": 5887,
-              "call_volume": 472,
-              "put_volume": 67,
-              "call_oi": 4071,
-              "put_oi": 1816
+              "vex": 1501995.9579540528,
+              "gex": 49021.8987246533,
+              "oi": 613,
+              "call_volume": 92,
+              "put_volume": 17,
+              "call_oi": 567,
+              "put_oi": 46
             }
           },
-          "2026-12-24": {
-            "target": 130.0,
-            "source_strike": 130.0,
+          "2027-01-15": {
+            "target": 120.0,
+            "source_strike": 120.0,
             "direction": "up",
-            "close": 0.09604577,
-            "touch": 0.20385144,
-            "raw_close": 0.09604577,
-            "raw_touch": 0.20385144,
-            "iv": 1.227055,
+            "close": 0.11944344,
+            "touch": 0.25237195,
+            "raw_close": 0.11944344,
+            "raw_touch": 0.25237195,
+            "iv": 0.901856,
             "iv_quality": "high",
-            "expected_move": 24.0801,
-            "dte": 15.014,
+            "expected_move": 21.7133,
+            "dte": 24.181,
             "drivers": {
-              "vex": 1023858.3067445492,
-              "gex": 35869.078497524824,
-              "oi": 922,
-              "call_volume": 89,
-              "put_volume": 13,
-              "call_oi": 671,
-              "put_oi": 251
-            }
-          },
-          "2026-12-31": {
-            "target": 130.0,
-            "source_strike": 130.0,
-            "direction": "up",
-            "close": 0.12047279,
-            "touch": 0.25882445,
-            "raw_close": 0.12047279,
-            "raw_touch": 0.25882445,
-            "iv": 1.157299,
-            "iv_quality": "high",
-            "expected_move": 27.5006,
-            "dte": 22.014,
-            "drivers": {
-              "vex": 1548411.5944907896,
-              "gex": 52520.35763706808,
-              "oi": 673,
-              "call_volume": 149,
-              "put_volume": 3,
-              "call_oi": 624,
-              "put_oi": 49
+              "vex": 2640285.5902624335,
+              "gex": 75734.25025764923,
+              "oi": 9547,
+              "call_volume": 279,
+              "put_volume": 1,
+              "call_oi": 5148,
+              "put_oi": 4399
             }
           }
         }
       },
       "expiry_models": {
-        "2026-12-11": {
-          "reference_iv": 1.435549697265625,
-          "quality": "high",
-          "clean_samples": 167,
-          "samples": 167,
-          "quoted_clean_samples": 111,
-          "dte": 2.014,
-          "expected_move": 10.3173
-        },
-        "2026-12-18": {
-          "reference_iv": 1.3125034374999998,
-          "quality": "high",
-          "clean_samples": 126,
-          "samples": 126,
-          "quoted_clean_samples": 84,
-          "dte": 9.014,
-          "expected_move": 19.9573
-        },
         "2026-12-24": {
-          "reference_iv": 1.2270546459960938,
+          "reference_iv": 0.8652357226562499,
           "quality": "high",
-          "clean_samples": 36,
-          "samples": 36,
-          "quoted_clean_samples": 24,
-          "dte": 15.014,
-          "expected_move": 24.0801
+          "clean_samples": 176,
+          "samples": 176,
+          "quoted_clean_samples": 116,
+          "dte": 2.181,
+          "expected_move": 6.2562
         },
         "2026-12-31": {
-          "reference_iv": 1.157298908293968,
+          "reference_iv": 0.8363166738985985,
+          "quality": "high",
+          "clean_samples": 133,
+          "samples": 133,
+          "quoted_clean_samples": 87,
+          "dte": 9.181,
+          "expected_move": 12.407
+        },
+        "2027-01-08": {
+          "reference_iv": 0.875321457340309,
           "quality": "high",
           "clean_samples": 36,
           "samples": 36,
           "quoted_clean_samples": 24,
-          "dte": 22.014,
-          "expected_move": 27.5006
+          "dte": 17.181,
+          "expected_move": 17.7641
+        },
+        "2027-01-15": {
+          "reference_iv": 0.9018564501953125,
+          "quality": "high",
+          "clean_samples": 36,
+          "samples": 36,
+          "quoted_clean_samples": 24,
+          "dte": 24.181,
+          "expected_move": 21.7133
         }
       },
       "monotonic_adjustments": 0,
@@ -979,170 +979,170 @@
       "status": "regular_live",
       "insights": [
         {
-          "id": "prob-touch-80.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
+          "id": "prob-touch-105.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
           "kind": "probability",
-          "title": "P снизилась · $80 · 2026-12-11",
+          "title": "P снизилась · $105 · 2026-12-24",
           "strength": 100,
-          "text": "P(касания) 8.1%. за час -66.9 п.п.. за день -66.9 п.п..",
+          "text": "P(касания) 8.0%. за час -63.4 п.п.. за день -63.4 п.п..",
           "prob_focus": {
-            "target": 80.0,
-            "exp": "2026-12-11",
+            "target": 105.0,
+            "exp": "2026-12-24",
             "kind": "touch"
           }
         },
         {
-          "id": "prob-touch-80.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
+          "id": "prob-touch-100.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
           "kind": "probability",
-          "title": "P снизилась · $80 · 2026-12-18",
+          "title": "P снизилась · $100 · 2026-12-24",
           "strength": 100,
-          "text": "P(касания) 38.9%. за час -41.1 п.п.. за день -41.1 п.п..",
-          "prob_focus": {
-            "target": 80.0,
-            "exp": "2026-12-18",
-            "kind": "touch"
-          }
-        },
-        {
-          "id": "prob-touch-70.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
-          "kind": "probability",
-          "title": "P снизилась · $70 · 2026-12-11",
-          "strength": 100,
-          "text": "P(касания) 0.3%. за час -40.7 п.п.. за день -40.7 п.п..",
-          "prob_focus": {
-            "target": 70.0,
-            "exp": "2026-12-11",
-            "kind": "touch"
-          }
-        },
-        {
-          "id": "prob-touch-90.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
-          "kind": "probability",
-          "title": "P снизилась · $90 · 2026-12-11",
-          "strength": 100,
-          "text": "P(касания) 51.4%. за час -37.8 п.п.. за день -37.8 п.п..",
-          "prob_focus": {
-            "target": 90.0,
-            "exp": "2026-12-11",
-            "kind": "touch"
-          }
-        },
-        {
-          "id": "prob-touch-70.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
-          "kind": "probability",
-          "title": "P снизилась · $70 · 2026-12-18",
-          "strength": 100,
-          "text": "P(касания) 13.6%. за час -37.4 п.п.. за день -37.4 п.п..",
-          "prob_focus": {
-            "target": 70.0,
-            "exp": "2026-12-18",
-            "kind": "touch"
-          }
-        },
-        {
-          "id": "prob-close-80.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
-          "kind": "probability",
-          "title": "P снизилась · $80 · 2026-12-11",
-          "strength": 100,
-          "text": "P(закрытия) 4.2%. за час -36.4 п.п.. за день -36.4 п.п..",
-          "prob_focus": {
-            "target": 80.0,
-            "exp": "2026-12-11",
-            "kind": "close"
-          }
-        },
-        {
-          "id": "prob-touch-100.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
-          "kind": "probability",
-          "title": "P выросла · $100 · 2026-12-18",
-          "strength": 100,
-          "text": "P(касания) 85.9%. за час +24.7 п.п.. за день +24.7 п.п..",
+          "text": "P(касания) 30.9%. за час -57.2 п.п.. за день -57.2 п.п..",
           "prob_focus": {
             "target": 100.0,
-            "exp": "2026-12-18",
+            "exp": "2026-12-24",
             "kind": "touch"
           }
         },
         {
-          "id": "prob-close-80.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
+          "id": "prob-touch-110.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
           "kind": "probability",
-          "title": "P снизилась · $80 · 2026-12-18",
+          "title": "P снизилась · $110 · 2026-12-24",
           "strength": 100,
-          "text": "P(закрытия) 20.5%. за час -23.5 п.п.. за день -23.5 п.п..",
+          "text": "P(касания) 1.4%. за час -55.5 п.п.. за день -55.5 п.п..",
+          "prob_focus": {
+            "target": 110.0,
+            "exp": "2026-12-24",
+            "kind": "touch"
+          }
+        },
+        {
+          "id": "prob-touch-80.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
+          "kind": "probability",
+          "title": "P снизилась · $80 · 2026-12-24",
+          "strength": 100,
+          "text": "P(касания) 2.1%. за час -46.4 п.п.. за день -46.4 п.п..",
           "prob_focus": {
             "target": 80.0,
-            "exp": "2026-12-18",
-            "kind": "close"
+            "exp": "2026-12-24",
+            "kind": "touch"
           }
         },
         {
-          "id": "prob-close-70.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
+          "id": "prob-touch-110.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
           "kind": "probability",
-          "title": "P снизилась · $70 · 2026-12-11",
+          "title": "P снизилась · $110 · 2026-12-31",
           "strength": 100,
-          "text": "P(закрытия) 0.1%. за час -21.7 п.п.. за день -21.7 п.п..",
+          "text": "P(касания) 20.6%. за час -40.6 п.п.. за день -40.6 п.п..",
           "prob_focus": {
-            "target": 70.0,
-            "exp": "2026-12-11",
-            "kind": "close"
+            "target": 110.0,
+            "exp": "2026-12-31",
+            "kind": "touch"
           }
         },
         {
-          "id": "prob-close-70.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
+          "id": "prob-touch-105.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
           "kind": "probability",
-          "title": "P снизилась · $70 · 2026-12-18",
+          "title": "P снизилась · $105 · 2026-12-31",
           "strength": 100,
-          "text": "P(закрытия) 7.1%. за час -20.6 п.п.. за день -20.6 п.п..",
+          "text": "P(касания) 36.4%. за час -37.9 п.п.. за день -37.9 п.п..",
           "prob_focus": {
-            "target": 70.0,
-            "exp": "2026-12-18",
-            "kind": "close"
+            "target": 105.0,
+            "exp": "2026-12-31",
+            "kind": "touch"
           }
         },
         {
-          "id": "prob-touch-100.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
+          "id": "prob-touch-120.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
           "kind": "probability",
-          "title": "P выросла · $100 · 2026-12-11",
+          "title": "P снизилась · $120 · 2026-12-31",
           "strength": 100,
-          "text": "P(касания) 74.5%. за час +19.7 п.п.. за день +19.7 п.п..",
+          "text": "P(касания) 5.4%. за час -35.0 п.п.. за день -35.0 п.п..",
+          "prob_focus": {
+            "target": 120.0,
+            "exp": "2026-12-31",
+            "kind": "touch"
+          }
+        },
+        {
+          "id": "prob-touch-120.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
+          "kind": "probability",
+          "title": "P снизилась · $120 · 2026-12-24",
+          "strength": 100,
+          "text": "P(касания) 0.0%. за час -34.8 п.п.. за день -34.8 п.п..",
+          "prob_focus": {
+            "target": 120.0,
+            "exp": "2026-12-24",
+            "kind": "touch"
+          }
+        },
+        {
+          "id": "prob-touch-100.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
+          "kind": "probability",
+          "title": "P снизилась · $100 · 2026-12-31",
+          "strength": 100,
+          "text": "P(касания) 59.6%. за час -29.7 п.п.. за день -29.7 п.п..",
           "prob_focus": {
             "target": 100.0,
-            "exp": "2026-12-11",
+            "exp": "2026-12-31",
             "kind": "touch"
           }
         },
         {
-          "id": "prob-level-up-97.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
+          "id": "prob-touch-80.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
           "kind": "probability",
-          "title": "Ближайший вероятностный уровень · $97",
-          "strength": 99,
-          "text": "Касание до 2026-12-18: 98.9%; закрытие за уровнем: 45.6%.",
+          "title": "P снизилась · $80 · 2026-12-31",
+          "strength": 100,
+          "text": "P(касания) 25.5%. за час -29.3 п.п.. за день -29.3 п.п..",
           "prob_focus": {
-            "target": 97.0,
-            "exp": "2026-12-18",
+            "target": 80.0,
+            "exp": "2026-12-31",
             "kind": "touch"
           }
         },
         {
-          "id": "prob-touch-90.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
+          "id": "prob-close-105.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
           "kind": "probability",
-          "title": "P снизилась · $90 · 2026-12-18",
-          "strength": 89,
-          "text": "P(касания) 75.0%. за час -15.9 п.п.. за день -15.9 п.п..",
+          "title": "P снизилась · $105 · 2026-12-24",
+          "strength": 100,
+          "text": "P(закрытия) 3.9%. за час -28.8 п.п.. за день -28.8 п.п..",
           "prob_focus": {
-            "target": 90.0,
-            "exp": "2026-12-18",
+            "target": 105.0,
+            "exp": "2026-12-24",
+            "kind": "close"
+          }
+        },
+        {
+          "id": "prob-touch-70.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
+          "kind": "probability",
+          "title": "P снизилась · $70 · 2026-12-31",
+          "strength": 100,
+          "text": "P(касания) 3.3%. за час -26.2 п.п.. за день -26.2 п.п..",
+          "prob_focus": {
+            "target": 70.0,
+            "exp": "2026-12-31",
             "kind": "touch"
           }
         },
         {
-          "id": "prob-level-down-90.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
+          "id": "prob-level-up-94.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
+          "kind": "probability",
+          "title": "Ближайший вероятностный уровень · $94",
+          "strength": 98,
+          "text": "Касание до 2026-12-31: 96.8%; закрытие за уровнем: 46.2%.",
+          "prob_focus": {
+            "target": 94.0,
+            "exp": "2026-12-31",
+            "kind": "touch"
+          }
+        },
+        {
+          "id": "prob-level-down-90.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
           "kind": "probability",
           "title": "Ближайший вероятностный уровень · $90",
-          "strength": 84,
-          "text": "Касание до 2026-12-18: 75.0%; закрытие за уровнем: 40.0%.",
+          "strength": 86,
+          "text": "Касание до 2026-12-31: 78.4%; закрытие за уровнем: 40.8%.",
           "prob_focus": {
             "target": 90.0,
-            "exp": "2026-12-18",
+            "exp": "2026-12-31",
             "kind": "touch"
           }
         }
@@ -1151,157 +1151,157 @@
   ],
   "events": [
     {
-      "id": "prob-touch-90.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $90 · 2026-12-18",
-      "text": "P(касания) 75.0%. за час -15.9 п.п.. за день -15.9 п.п..",
-      "strength": 89,
+      "id": "prob-touch-70.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $70 · 2026-12-31",
+      "text": "P(касания) 3.3%. за час -26.2 п.п.. за день -26.2 п.п..",
+      "strength": 100,
       "prob_focus": {
-        "target": 90.0,
-        "exp": "2026-12-18",
+        "target": 70.0,
+        "exp": "2026-12-31",
         "kind": "touch"
       },
       "model_version": "expiry-surface-v2"
     },
     {
-      "id": "prob-touch-100.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P выросла · $100 · 2026-12-11",
-      "text": "P(касания) 74.5%. за час +19.7 п.п.. за день +19.7 п.п..",
+      "id": "prob-close-105.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $105 · 2026-12-24",
+      "text": "P(закрытия) 3.9%. за час -28.8 п.п.. за день -28.8 п.п..",
+      "strength": 100,
+      "prob_focus": {
+        "target": 105.0,
+        "exp": "2026-12-24",
+        "kind": "close"
+      },
+      "model_version": "expiry-surface-v2"
+    },
+    {
+      "id": "prob-touch-80.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $80 · 2026-12-31",
+      "text": "P(касания) 25.5%. за час -29.3 п.п.. за день -29.3 п.п..",
+      "strength": 100,
+      "prob_focus": {
+        "target": 80.0,
+        "exp": "2026-12-31",
+        "kind": "touch"
+      },
+      "model_version": "expiry-surface-v2"
+    },
+    {
+      "id": "prob-touch-100.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $100 · 2026-12-31",
+      "text": "P(касания) 59.6%. за час -29.7 п.п.. за день -29.7 п.п..",
       "strength": 100,
       "prob_focus": {
         "target": 100.0,
-        "exp": "2026-12-11",
+        "exp": "2026-12-31",
         "kind": "touch"
       },
       "model_version": "expiry-surface-v2"
     },
     {
-      "id": "prob-close-70.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $70 · 2026-12-18",
-      "text": "P(закрытия) 7.1%. за час -20.6 п.п.. за день -20.6 п.п..",
+      "id": "prob-touch-120.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $120 · 2026-12-24",
+      "text": "P(касания) 0.0%. за час -34.8 п.п.. за день -34.8 п.п..",
       "strength": 100,
       "prob_focus": {
-        "target": 70.0,
-        "exp": "2026-12-18",
-        "kind": "close"
+        "target": 120.0,
+        "exp": "2026-12-24",
+        "kind": "touch"
       },
       "model_version": "expiry-surface-v2"
     },
     {
-      "id": "prob-close-70.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $70 · 2026-12-11",
-      "text": "P(закрытия) 0.1%. за час -21.7 п.п.. за день -21.7 п.п..",
+      "id": "prob-touch-120.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $120 · 2026-12-31",
+      "text": "P(касания) 5.4%. за час -35.0 п.п.. за день -35.0 п.п..",
       "strength": 100,
       "prob_focus": {
-        "target": 70.0,
-        "exp": "2026-12-11",
-        "kind": "close"
+        "target": 120.0,
+        "exp": "2026-12-31",
+        "kind": "touch"
       },
       "model_version": "expiry-surface-v2"
     },
     {
-      "id": "prob-close-80.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $80 · 2026-12-18",
-      "text": "P(закрытия) 20.5%. за час -23.5 п.п.. за день -23.5 п.п..",
+      "id": "prob-touch-105.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $105 · 2026-12-31",
+      "text": "P(касания) 36.4%. за час -37.9 п.п.. за день -37.9 п.п..",
+      "strength": 100,
+      "prob_focus": {
+        "target": 105.0,
+        "exp": "2026-12-31",
+        "kind": "touch"
+      },
+      "model_version": "expiry-surface-v2"
+    },
+    {
+      "id": "prob-touch-110.0-2026-12-31-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $110 · 2026-12-31",
+      "text": "P(касания) 20.6%. за час -40.6 п.п.. за день -40.6 п.п..",
+      "strength": 100,
+      "prob_focus": {
+        "target": 110.0,
+        "exp": "2026-12-31",
+        "kind": "touch"
+      },
+      "model_version": "expiry-surface-v2"
+    },
+    {
+      "id": "prob-touch-80.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $80 · 2026-12-24",
+      "text": "P(касания) 2.1%. за час -46.4 п.п.. за день -46.4 п.п..",
       "strength": 100,
       "prob_focus": {
         "target": 80.0,
-        "exp": "2026-12-18",
-        "kind": "close"
+        "exp": "2026-12-24",
+        "kind": "touch"
       },
       "model_version": "expiry-surface-v2"
     },
     {
-      "id": "prob-touch-100.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P выросла · $100 · 2026-12-18",
-      "text": "P(касания) 85.9%. за час +24.7 п.п.. за день +24.7 п.п..",
+      "id": "prob-touch-110.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $110 · 2026-12-24",
+      "text": "P(касания) 1.4%. за час -55.5 п.п.. за день -55.5 п.п..",
+      "strength": 100,
+      "prob_focus": {
+        "target": 110.0,
+        "exp": "2026-12-24",
+        "kind": "touch"
+      },
+      "model_version": "expiry-surface-v2"
+    },
+    {
+      "id": "prob-touch-100.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $100 · 2026-12-24",
+      "text": "P(касания) 30.9%. за час -57.2 п.п.. за день -57.2 п.п..",
       "strength": 100,
       "prob_focus": {
         "target": 100.0,
-        "exp": "2026-12-18",
+        "exp": "2026-12-24",
         "kind": "touch"
       },
       "model_version": "expiry-surface-v2"
     },
     {
-      "id": "prob-close-80.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $80 · 2026-12-11",
-      "text": "P(закрытия) 4.2%. за час -36.4 п.п.. за день -36.4 п.п..",
+      "id": "prob-touch-105.0-2026-12-24-2026-12-22T16:39:25.540634+00:00",
+      "time": "2026-12-22T16:39:25.540634+00:00",
+      "title": "⚡ P снизилась · $105 · 2026-12-24",
+      "text": "P(касания) 8.0%. за час -63.4 п.п.. за день -63.4 п.п..",
       "strength": 100,
       "prob_focus": {
-        "target": 80.0,
-        "exp": "2026-12-11",
-        "kind": "close"
-      },
-      "model_version": "expiry-surface-v2"
-    },
-    {
-      "id": "prob-touch-70.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $70 · 2026-12-18",
-      "text": "P(касания) 13.6%. за час -37.4 п.п.. за день -37.4 п.п..",
-      "strength": 100,
-      "prob_focus": {
-        "target": 70.0,
-        "exp": "2026-12-18",
-        "kind": "touch"
-      },
-      "model_version": "expiry-surface-v2"
-    },
-    {
-      "id": "prob-touch-90.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $90 · 2026-12-11",
-      "text": "P(касания) 51.4%. за час -37.8 п.п.. за день -37.8 п.п..",
-      "strength": 100,
-      "prob_focus": {
-        "target": 90.0,
-        "exp": "2026-12-11",
-        "kind": "touch"
-      },
-      "model_version": "expiry-surface-v2"
-    },
-    {
-      "id": "prob-touch-70.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $70 · 2026-12-11",
-      "text": "P(касания) 0.3%. за час -40.7 п.п.. за день -40.7 п.п..",
-      "strength": 100,
-      "prob_focus": {
-        "target": 70.0,
-        "exp": "2026-12-11",
-        "kind": "touch"
-      },
-      "model_version": "expiry-surface-v2"
-    },
-    {
-      "id": "prob-touch-80.0-2026-12-18-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $80 · 2026-12-18",
-      "text": "P(касания) 38.9%. за час -41.1 п.п.. за день -41.1 п.п..",
-      "strength": 100,
-      "prob_focus": {
-        "target": 80.0,
-        "exp": "2026-12-18",
-        "kind": "touch"
-      },
-      "model_version": "expiry-surface-v2"
-    },
-    {
-      "id": "prob-touch-80.0-2026-12-11-2026-12-09T20:40:14.939400+00:00",
-      "time": "2026-12-09T20:40:14.939400+00:00",
-      "title": "⚡ P снизилась · $80 · 2026-12-11",
-      "text": "P(касания) 8.1%. за час -66.9 п.п.. за день -66.9 п.п..",
-      "strength": 100,
-      "prob_focus": {
-        "target": 80.0,
-        "exp": "2026-12-11",
+        "target": 105.0,
+        "exp": "2026-12-24",
         "kind": "touch"
       },
       "model_version": "expiry-surface-v2"
